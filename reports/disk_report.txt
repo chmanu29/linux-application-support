@@ -1,0 +1,65 @@
+===== DISK MONITORING REPORT =====
+Mount: /usr/lib/modules/6.18.33.1-microsoft-standard-WSL2
+Disk Usage: 0%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /mnt/wsl
+Disk Usage: 1%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /usr/lib/wsl/drivers
+Disk Usage: 38%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /
+Disk Usage: 1%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /mnt/wslg
+Disk Usage: 1%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /usr/lib/wsl/lib
+Disk Usage: 0%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /init
+Disk Usage: 1%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /run
+Disk Usage: 1%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /run/lock
+Disk Usage: 0%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /run/shm
+Disk Usage: 0%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /mnt/wslg/versions.txt
+Disk Usage: 1%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /mnt/wslg/doc
+Disk Usage: 1%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /mnt/c
+Disk Usage: 38%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /mnt/d
+Disk Usage: 3%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /mnt/e
+Disk Usage: 1%
+STATUS: Disk usage is normal.
+-------------------------
+Mount: /run/user/1000
+Disk Usage: 1%
+STATUS: Disk usage is normal.
+-------------------------

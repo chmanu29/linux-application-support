@@ -1,0 +1,3 @@
+===== SERVICE MONITORING =====
+Checking service: cron
+STATUS: cron is RUNNING
